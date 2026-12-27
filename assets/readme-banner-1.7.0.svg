@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="清晏 PureFeed">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0f1a"/>
+      <stop offset="52%" stop-color="#131c33"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="88%" cy="18%" r="42%">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="16%" cy="85%" r="36%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="qbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="260" rx="28" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="258" rx="27" fill="none" stroke="url(#rim)" stroke-width="1.5"/>
+  <rect width="1200" height="260" rx="28" fill="url(#glow1)"/>
+  <rect width="1200" height="260" rx="28" fill="url(#glow2)"/>
+  <g transform="translate(64,62)">
+    <rect x="4" y="4" width="128" height="128" rx="30" fill="url(#qbg)" stroke="#ffffff" stroke-opacity="0.42" stroke-width="2.5"/>
+    <text x="68" y="89" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="64" font-weight="700" fill="#ffffff">Q</text>
+  </g>
+  <text x="230" y="114" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="52" font-weight="700" fill="#f8fafc">清晏 <tspan font-size="30" font-weight="500" fill="#93c5fd">PureFeed</tspan></text>
+  <text x="232" y="168" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" fill="#cbd5e1">让信息更干净，让画面更纯粹 —— 抖音内容过滤与交互增强模块</text>
+  <g font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="600">
+    <rect x="232" y="192" width="92" height="32" rx="16" fill="#3b82f6" fill-opacity="0.32" stroke="#93c5fd" stroke-opacity="0.45"/>
+    <text x="278" y="213" text-anchor="middle" fill="#eff6ff">v1.7.0</text>
+    <rect x="336" y="192" width="160" height="32" rx="16" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.24"/>
+    <text x="416" y="213" text-anchor="middle" fill="#e2e8f0">液态玻璃 · 石墨蓝</text>
+    <rect x="508" y="192" width="144" height="32" rx="16" fill="#ffffff" fill-opacity="0.10" stroke="#ffffff" stroke-opacity="0.20"/>
+    <text x="580" y="213" text-anchor="middle" fill="#e2e8f0">113 项精选设置</text>
+    <rect x="664" y="192" width="182" height="32" rx="16" fill="#ffffff" fill-opacity="0.10" stroke="#ffffff" stroke-opacity="0.20"/>
+    <text x="755" y="213" text-anchor="middle" fill="#e2e8f0">LSPatch · 免 Root</text>
+  </g>
+</svg>
