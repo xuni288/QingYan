@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark-1.7.0.svg">
-    <img src="assets/hero-light-1.7.0.svg" alt="清晏 PureFeed — 让信息更干净，让画面更纯粹" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark-1.7.1.svg">
+    <img src="assets/hero-light-1.7.1.svg" alt="清晏 PureFeed — 让信息更干净，让画面更纯粹" width="100%">
   </picture>
 </p>
 
@@ -41,7 +41,7 @@
     <td width="50%" valign="top">
       <img src="assets/icons/glass.svg" width="40" alt="液态玻璃面板">
       <br><strong>液态玻璃交互面板</strong>
-      <p>液态玻璃搭配石墨蓝，支持深浅双主题、手机贴底抽屉、平板右侧分栏、无遮罩「透视」画面微调与标签流快捷编辑。</p>
+      <p>液态玻璃搭配石墨蓝与冰蓝水滴徽标，支持深浅双主题、手机贴底抽屉、平板自适应分栏与无遮罩「透视」微调。</p>
     </td>
     <td width="50%" valign="top">
       <img src="assets/icons/save.svg" width="40" alt="下载与评论增强">
@@ -51,7 +51,7 @@
   </tr>
 </table>
 
-**1.7.0 更新摘要**：优化免 Root 内嵌环境下的运行兼容性与登录会话稳定性；液态玻璃浅/深界面细节打磨；保持 **113 项**精选设置与配置导入导出向下兼容。完整记录见 [CHANGELOG.md](CHANGELOG.md)。
+**1.7.1 更新摘要**：新增冰蓝玻璃水滴应用图标（独立模块在系统应用列表中显示专属图标，支持 Android 13+ 主题图标）；设置面板标题栏与侧边栏入口徽标统一升级为同款水滴标识；保持 **113 项**精选设置与配置导入导出向下兼容。完整记录见 [CHANGELOG.md](CHANGELOG.md)。
 
 <details>
 <summary><strong>查看 113 项功能分组总览（9 个分组）</strong></summary>
@@ -75,8 +75,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/showcase-dark-1.7.0-v2.png">
-    <img src="docs/images/showcase-light-1.7.0-v2.png" alt="清晏 1.7.0 液态玻璃界面实机展示" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/showcase-dark-1.7.1.png">
+    <img src="docs/images/showcase-light-1.7.1.png" alt="清晏 1.7.1 液态玻璃界面实机展示" width="100%">
   </picture>
 </p>
 
@@ -88,7 +88,7 @@
 
 | 浅色概览 | 深色概览 | 模块管理 | 功能自检 |
 | :---: | :---: | :---: | :---: |
-| <img src="docs/images/settings-overview-light-1.7.0.png" width="210" alt="浅色概览"> | <img src="docs/images/settings-overview-dark-1.7.0.png" width="210" alt="深色概览"> | <img src="docs/images/settings-manage-1.7.0.png" width="210" alt="模块管理"> | <img src="docs/images/self-check-1.7.0.png" width="210" alt="功能自检"> |
+| <img src="docs/images/settings-overview-light-1.7.1.png" width="210" alt="浅色概览"> | <img src="docs/images/settings-overview-dark-1.7.1.png" width="210" alt="深色概览"> | <img src="docs/images/settings-manage-1.7.1.png" width="210" alt="模块管理"> | <img src="docs/images/self-check-1.7.1.png" width="210" alt="功能自检"> |
 
 </details>
 
@@ -96,11 +96,11 @@
 
 | 项目 | 说明 |
 | :--- | :--- |
-| 当前版本 | `1.7.0`（`versionName`）/ `38`（`versionCode`），模块标签「清晏」 |
+| 当前版本 | `1.7.1`（`versionName`）/ `39`（`versionCode`），模块标签「清晏」 |
 | 模块包名 / 作用域 | `dev.local.fusion` / 抖音 `com.ss.android.ugc.aweme`（启用时只勾选抖音） |
 | 适配宿主 | 抖音 **41.7.0**（`versionCode = 1400300`）；其他版本按独立组件降级跳过未匹配项 |
 | 运行形态 | 实测为 **免 Root LSPatch 内嵌（`sigBypassLevel=2`）**；Root LSPosed 独立加载环境未专项实测 |
-| 系统要求 | `minSdk 26`（Android 8.0）/ `targetSdk 34`；**Android 17** 实机回归通过，兼容 Android 15 等主流系统 |
+| 系统要求 | `minSdk 26`（Android 8.0）/ `targetSdk 34`；**Android 17** 平板与 **Android 15** 手机实机验证通过 |
 | 屏幕形态 | 手机竖屏贴底抽屉与平板自适应分栏自动切换，手机/平板屏幕宽度 `<540dp` 为手机布局 |
 
 ## 安装与使用
@@ -113,7 +113,7 @@
 
 ### 方式一：已有 LSPatch / 框架环境（推荐）
 
-1. 前往 [Releases](https://github.com/xuni288/QingYan/releases/latest) 下载 `QingYan-1.7.0-module-38.apk`。
+1. 前往 [Releases](https://github.com/xuni288/QingYan/releases/latest) 下载 `QingYan-1.7.1-module-39.apk`。
 2. 在 LSPatch 管理器中导入该模块并启用，作用域**只勾选抖音**（`com.ss.android.ugc.aweme`）。
 3. 在系统应用信息中**强行停止**抖音，再重新打开即可生效。
 
@@ -123,7 +123,7 @@
 <summary><strong>展开 LSPatch 自行合成步骤与覆盖升级注意事项</strong></summary>
 <br>
 
-1. 从官方渠道获取抖音原版安装包，并下载本仓库 Release 的 `QingYan-1.7.0-module-38.apk`。
+1. 从官方渠道获取抖音原版安装包，并下载本仓库 Release 的 `QingYan-1.7.1-module-39.apk`。
 2. 使用 LSPatch 标准流程（嵌入模块模式）将模块打进官方包。
 3. 安装合成后的包（若手机已装同签名同版本代码的抖音，可直接覆盖安装保留数据）。
 
