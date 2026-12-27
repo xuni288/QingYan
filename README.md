@@ -1,103 +1,166 @@
 <p align="center">
-  <img src="assets/readme-banner-1.7.0.svg" alt="清晏 PureFeed · 让信息更干净，让画面更纯粹" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark-1.7.0.svg">
+    <img src="assets/hero-light-1.7.0.svg" alt="清晏 PureFeed — 让信息更干净，让画面更纯粹" width="100%">
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/xuni288/QingYan/releases/latest"><img src="https://img.shields.io/github/v/release/xuni288/QingYan?label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC&color=2563eb" alt="GitHub release"></a>
-  <img src="https://img.shields.io/badge/%E5%8F%91%E8%A1%8C%E5%BD%A2%E5%BC%8F-%E7%8B%AC%E7%AB%8B%20APK-1d4ed8" alt="distribution">
-  <img src="https://img.shields.io/badge/%E9%80%82%E7%94%A8%E5%AE%BF%E4%B8%BB-%E6%8A%96%E9%9F%B3-0ea5e9" alt="target">
-  <img src="https://img.shields.io/badge/%E7%B2%BE%E9%80%89%E8%AE%BE%E7%BD%AE-113%20%E9%A1%B9-3b82f6" alt="features">
+  <a href="https://github.com/xuni288/QingYan/releases/latest"><strong>下载独立模块</strong></a>
+  &nbsp;·&nbsp; <a href="#功能亮点">功能亮点</a>
+  &nbsp;·&nbsp; <a href="#界面预览">界面预览</a>
+  &nbsp;·&nbsp; <a href="#适配环境">适配环境</a>
+  &nbsp;·&nbsp; <a href="#安装与使用">安装指南</a>
+  &nbsp;·&nbsp; <a href="#常见问题">常见问题</a>
+  &nbsp;·&nbsp; <a href="CHANGELOG.md">更新日志</a>
 </p>
 
-# 清晏 1.7.0（PureFeed）
+<br>
 
-面向抖音的内容过滤与交互增强模块，基于 Xposed 框架接口开发。核心思路是：**用明确的作品字段做精准过滤，用干净通透的界面定制减少干扰，所有配置与统计均保存在本机**。
+> [!NOTE]
+> **仓库说明**：本仓库用于展示清晏的功能介绍、使用文档与实机界面，仅通过 [Releases](https://github.com/xuni288/QingYan/releases/latest) 发布自研的**独立模块安装包**（不含抖音官方安装包或内嵌宿主）。免 Root 内嵌使用可按下方教程用官方原包自行合成。
 
-**[下载独立模块 APK（v1.7.0）](https://github.com/xuni288/QingYan/releases/latest)** · [安装与使用](#安装与使用) · [更新日志](CHANGELOG.md) · [问题反馈](https://github.com/xuni288/QingYan/issues)
+## 功能亮点
 
-> **本仓库托管范围说明**
-> 本仓库为公开项目主页，仅包含**项目介绍、使用文档、实机脱敏截图与发行记录**，不含任何 Java 源码或 Gradle 工程文件。Releases 仅提供自研的**独立模块安装包** `QingYan-1.7.0-module-38.apk`（169,352 字节）。
->
-> **边界声明：** 不在仓库或 Release 中托管抖音官方安装包、重打包/重签名的宿主客户端，也不包含任何签名私钥或设备日志。如需免 Root 内嵌使用，请自行从官方渠道获取原版抖音并按 LSPatch 标准流程合成。
+清晏是一款面向抖音的 Xposed 内容过滤与交互增强模块：用明确的作品字段做过滤，用干净通透的液态玻璃面板定制界面。所有配置与净化统计均保存在本机，纯系统 View 构建，轻量不臃肿。
 
----
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/icons/filter.svg" width="40" alt="精准视频过滤">
+      <br><strong>精准视频过滤</strong>
+      <p>按作品字段过滤广告、直播预览、单/多图图文、商品店铺、带货与音乐推广、短剧推荐卡等；覆盖推荐、关注与多列瀑布流，带防白屏分流保护。</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/icons/tabs.svg" width="40" alt="纯刷与标签锁定">
+      <br><strong>纯刷模式与标签锁定</strong>
+      <p>隐藏顶部频道后，滑向隐藏频道会自动改道回推荐视频流，真正打不开隐藏页；「推荐」文字也可隐藏，只留纯粹播放画面。</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/icons/glass.svg" width="40" alt="液态玻璃面板">
+      <br><strong>液态玻璃交互面板</strong>
+      <p>液态玻璃搭配石墨蓝，支持深浅双主题、手机贴底抽屉、平板右侧分栏、无遮罩「透视」画面微调与标签流快捷编辑。</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/icons/save.svg" width="40" alt="下载与评论增强">
+      <br><strong>下载与评论增强</strong>
+      <p>保存评论图片/视频与实况照片、按作者分目录归档、链接净化、评论区主题与字号实时预览，以及双击与长按快捷手势。</p>
+    </td>
+  </tr>
+</table>
 
-## 1.7.0 更新亮点
-
-1. **兼容性与运行稳定性改进**：优化免 Root 内嵌环境下的运行适配与登录会话稳定性，减少环境差异引起的登录异常；覆盖升级可保留原有登录态与全部个人设置。
-2. **液态玻璃 + 石墨蓝界面**：Android 12+ 支持系统硬件实时玻璃模糊（低版本自动回退高对比半透色板），深/浅双主题、贴底玻璃抽屉、无遮罩「透视」画面微调与次级弹窗底部玻璃卡片风格统一，纯 Android Framework View 构建，轻量流畅。
-3. **113 项精选设置与编号稳定**：保持 9 个分组共 113 项功能设置，编号固定零漂移；支持按名称或编号实时搜索、标签流编辑与配置导入导出向下兼容。
-
----
-
-## 核心功能一览
-
-- **视频字段级精准过滤**：覆盖广告、开屏、直播与预览、单图/多图图文、商品店铺推广、带货营销、音乐推广、短剧推荐卡与剧集作品等；覆盖推荐流、关注流与多列瀑布流，并带软硬分流防白屏保护。
-- **已隐藏顶部标签彻底打不开（#139）**：隐藏顶部频道后，切向隐藏频道的滑动/跳转会被改道回推荐视频流，正常刷视频不受影响；「推荐」文字标签本身也可隐藏。
-- **模块入口随你选（#140）**：开启时把「清晏设置」卡片放进侧边栏（自动跟随宿主侧边栏明暗，实时展示净化条数与版本号）并隐藏悬浮气泡；关闭时恢复可拖动、可调透明度的悬浮气泡。
-- **下载保存与评论工具**：评论图片/视频与实况照片保存、格式与编码选择、按作者分目录、下载进度与链接净化、评论区主题与外观实时预览、双击/长按/分享快捷动作自定义等。
-
-## 界面预览（1.7.0 实机实拍，仅模块面板区域）
-
-![清晏 1.7.0 液态玻璃与石墨蓝界面：浅色概览、深色概览与模块管理](docs/images/showcase-1.7.0.png)
+**1.7.0 更新摘要**：优化免 Root 内嵌环境下的运行兼容性与登录会话稳定性；液态玻璃浅/深界面细节打磨；保持 **113 项**精选设置与配置导入导出向下兼容。完整记录见 [CHANGELOG.md](CHANGELOG.md)。
 
 <details>
-<summary>查看各界面单独大图（浅色概览 / 深色概览 / 模块管理 / 自检报告）</summary>
+<summary><strong>查看 113 项功能分组总览（9 个分组）</strong></summary>
 
-| 浅色概览 · 快捷概览 | 深色概览 · 石墨蓝玻璃 | 模块管理与检查更新 | 功能生效自检（`1.7.0`） |
-| :---: | :---: | :---: | :---: |
-| <img src="docs/images/settings-overview-light-1.7.0.png" width="220"> | <img src="docs/images/settings-overview-dark-1.7.0.png" width="220"> | <img src="docs/images/settings-manage-1.7.0.png" width="220"> | <img src="docs/images/self-check-1.7.0.png" width="220"> |
-
-> 截图均来自真实设备上的清晏设置面板，严格只裁切模块弹窗卡片区域，不含状态栏、宿主消息列表、个人账号或通知内容，也不包含任何设备品牌与型号信息。
+| 分组 | 数量 | 主要内容 |
+| :--- | :---: | :--- |
+| 快捷概览 | — | 高频开关汇总、净化条数统计、深浅色主题、显示编号开关、常用工具直达 |
+| 首页净化 | 20 | 顶部/底部导航标签隐藏、右栏头像/点赞/评论/收藏/唱片入口、昵称文案与贴纸 |
+| 透明与沉浸 | 11 | 顶栏/底栏/右栏与文案实时透明度、状态栏/导航栏透明、清爽模式 |
+| 视频过滤 | 23 | 广告、开屏、直播/预览、图文、推荐卡、商品、带货、音乐与标签流关键词类型 |
+| 高级过滤 | 7 | 作者黑白名单、关键词白名单、短剧推荐卡与剧集作品区分、过滤统计 |
+| 播放控制 | 12 | 自动连播与延迟、5 档倍速、返回保持进度、防误触刷新、时长角标 |
+| 手势操作 | 9 | 双击屏幕动作（四选一）、长按上下半屏、快捷菜单自定义、误触确认 |
+| 下载保存 | 12 | 评论媒体保存、GIF/MP4 格式、实况照片、编码与目录设置、进度通知 |
+| 评论与其他 | 7 | 评论区主题外观实时预览、评论快捷操作、弹窗关键词屏蔽、后台保留 |
+| 模块管理 | 12 | 抖音设置页入口、功能自检、诊断报告、配置导入导出、`#139–#144` 入口与更新 |
 
 </details>
 
----
+## 界面预览
 
-## 环境与适配
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/showcase-dark-1.7.0-v2.png">
+    <img src="docs/images/showcase-light-1.7.0-v2.png" alt="清晏 1.7.0 液态玻璃界面实机展示" width="100%">
+  </picture>
+</p>
+
+<p align="center"><sub>随系统主题自动切换浅色 / 深色预览 · 截图仅裁切模块面板区域，不含账号与设备信息</sub></p>
+
+<details>
+<summary>查看单独大图（浅色概览 / 深色概览 / 模块管理 / 功能自检）</summary>
+<br>
+
+| 浅色概览 | 深色概览 | 模块管理 | 功能自检 |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/images/settings-overview-light-1.7.0.png" width="210" alt="浅色概览"> | <img src="docs/images/settings-overview-dark-1.7.0.png" width="210" alt="深色概览"> | <img src="docs/images/settings-manage-1.7.0.png" width="210" alt="模块管理"> | <img src="docs/images/self-check-1.7.0.png" width="210" alt="功能自检"> |
+
+</details>
+
+## 适配环境
 
 | 项目 | 说明 |
 | :--- | :--- |
-| 模块版本 | `1.7.0`（`versionName`）/ `38`（`versionCode`），模块标签「清晏」 |
-| 模块包名 / 作用域 | `dev.local.fusion` / 抖音 `com.ss.android.ugc.aweme` |
-| 已实测宿主版本 | 抖音 **41.7.0**（`versionCode = 1400300`）；其他版本未保证兼容，未匹配或缺失的方法按独立组件降级跳过 |
-| 框架形态 | 实测为 **免 Root LSPatch 内嵌（`sigBypassLevel=2`）** + 传统 Xposed API 82；Root LSPosed 独立加载环境未专项实测 |
-| 系统环境 | **Android 17** 实机回归验收通过（覆盖内嵌模块加载与登录兼容全链路）；模块声明 `minSdk 26` / `targetSdk 34`，兼容 Android 15 等主流系统（Android 12+ 启用硬件玻璃模糊，低版本回退半透色板） |
-| 形态适配 | 手机竖屏贴底抽屉与平板自适应分栏布局自动切换 |
-
----
+| 当前版本 | `1.7.0`（`versionName`）/ `38`（`versionCode`），模块标签「清晏」 |
+| 模块包名 / 作用域 | `dev.local.fusion` / 抖音 `com.ss.android.ugc.aweme`（启用时只勾选抖音） |
+| 适配宿主 | 抖音 **41.7.0**（`versionCode = 1400300`）；其他版本按独立组件降级跳过未匹配项 |
+| 运行形态 | 实测为 **免 Root LSPatch 内嵌（`sigBypassLevel=2`）**；Root LSPosed 独立加载环境未专项实测 |
+| 系统要求 | `minSdk 26`（Android 8.0）/ `targetSdk 34`；**Android 17** 实机回归通过，兼容 Android 15 等主流系统 |
+| 屏幕形态 | 手机竖屏贴底抽屉与平板自适应分栏自动切换，手机/平板屏幕宽度 `<540dp` 为手机布局 |
 
 ## 安装与使用
 
-### 方式一：已有 Xposed / LSPatch 环境（推荐）
+> [!TIP]
+> **三种方式打开清晏面板**：
+> 1. 侧边栏卡片（默认开启 `#140`）：抖音左上角「三」菜单 → 点击 **「清晏设置」** 卡片；
+> 2. 悬浮气泡：在模块管理里关闭侧边栏入口后，视频页会出现可拖动、可调透明度的 `Q` 气泡；
+> 3. 抖音设置页：「我 → 右上角菜单 → 设置」中找到 **清晏设置** 入口。
 
-1. 在 [Releases](https://github.com/xuni288/QingYan/releases/latest) 下载 `QingYan-1.7.0-module-38.apk`。
-2. 安装 APK；在 LSPosed / LSPatch 管理界面中启用 **清晏**，作用域**只勾选抖音**（`com.ss.android.ugc.aweme`）。
-3. 完全退出抖音（在系统应用管理中「强行停止」）后重新打开。
-4. 打开清晏设置面板的入口：
-   - **侧边栏入口（#140 默认开启）**：左上角「三」菜单 → 点击侧边栏中的 **「清晏设置」** 卡片；
-   - **悬浮气泡（#140 关闭时）**：点击屏幕上的 `Q` / `清晏` 胶囊气泡；
-   - **抖音设置页**：进入抖音「我 → 右上角菜单 → 设置」中的「清晏设置」入口。
+### 方式一：已有 LSPatch / 框架环境（推荐）
 
-### 方式二：免 Root LSPatch 内嵌（自行合成）
+1. 前往 [Releases](https://github.com/xuni288/QingYan/releases/latest) 下载 `QingYan-1.7.0-module-38.apk`。
+2. 在 LSPatch 管理器中导入该模块并启用，作用域**只勾选抖音**（`com.ss.android.ugc.aweme`）。
+3. 在系统应用信息中**强行停止**抖音，再重新打开即可生效。
 
-本仓库不提供内嵌宿主包。如需免 Root 使用，请：
+### 方式二：免 Root 自行内嵌合成
 
-1. 准备从官方渠道获取的抖音原包与 Release 中的 `QingYan-1.7.0-module-38.apk`。
-2. 使用 LSPatch 标准流程将模块嵌入抖音（外层 `versionCode` 与原安装保持一致方可 `install -r` 覆盖保数据升级；不同外层版本代码覆盖会清除应用数据）。
-3. **关于登录兼容与重新登录**：模块内置的登录兼容组件用于在 LSPatch 内嵌（存在官方 `origin.apk` 的场景）下兼容非官方签名环境的登录与会话校验。已处于登录态的包覆盖升级可直接保留登录；若遇登录态过期，请保留带登录兼容的同一包内完成登录，不要换用无兼容组件的包登录，以免触发设备/签名证明风控（如 `error_code=1049`）。
+<details>
+<summary><strong>展开 LSPatch 自行合成步骤与覆盖升级注意事项</strong></summary>
+<br>
 
-> 升级与回退：模块设置保存在抖音私有 `SharedPreferences`（保留项的 `feature_*` 键名跨版本不变），同外层版本代码覆盖升级可保留原配置与登录态。模块内置「检查更新」（版本胶囊或模块管理页点击）可直接查询本仓库最新 Release。
+1. 从官方渠道获取抖音原版安装包，并下载本仓库 Release 的 `QingYan-1.7.0-module-38.apk`。
+2. 使用 LSPatch 标准流程（嵌入模块模式）将模块打进官方包。
+3. 安装合成后的包（若手机已装同签名同版本代码的抖音，可直接覆盖安装保留数据）。
+
+</details>
+
+> [!IMPORTANT]
+> **覆盖升级与登录态保留**：外层 `versionCode` 必须与当前已装版本一致（本适配为 `1400300`）才能用 `adb install -r` 保数据覆盖；版本代码不一致的覆盖会清除抖音全部本地数据。如需重新登录，请保留同一内嵌包完成登录，不要随意更换不同签名的宿主包。
+
+## 常见问题
+
+<details>
+<summary><strong>隐藏了顶部标签，左滑还是进了别的页面？</strong></summary>
+
+请确认模块管理中的「禁止滑入已隐藏顶部标签页」（`#139`）已开启，并在首页净化中勾选了对应标签。开启后隐藏频道已锁定改道回推荐页，左滑不会再进入这些频道。
+
+</details>
+
+<details>
+<summary><strong>清晏面板开了深色，为什么侧边栏的「清晏设置」卡片还是浅色？</strong></summary>
+
+这是刻意设计：侧边栏卡片会自动读取抖音侧边栏本身的明暗来决定外观，与面板内「面板外观」的深浅色开关互不影响。想看深色玻璃面板，只需在「快捷概览 → 面板外观」切到深色即可。
+
+</details>
+
+<details>
+<summary><strong>换设备或重装后，以前的过滤配置能带过去吗？</strong></summary>
+
+可以。在「模块管理 → 配置导入与导出」导出配置到剪贴板或文件，在新设备的同一页面粘贴导入即可。保留项的设置键名跨版本不变，同外层版本覆盖升级也会自动保留配置。
+
+</details>
+
+## 声明与反馈
+
+- 过滤判据基于公开作品字段匹配，抖音更新字段或规则变动可能造成个别误判，可在「过滤配置」中微调或按作者白名单保护。
+- 本项目为个人学习与技术交流用途，使用第三方模块修改客户端存在账号异常风险，请自行评估后谨慎使用。请勿用于商业售卖或冒充分发；相关商标与宿主版权归各自权利人所有。
+- 遇到问题或有功能建议，欢迎到 [Issues](https://github.com/xuni288/QingYan/issues) 反馈。
 
 ---
 
-## 仓库内容与发行校验
-
-- `README.md`：功能介绍、环境适配、安装与升级说明及 1.7.0 实机效果展示。
-- `CHANGELOG.md`：1.7.0 更新记录与发行包 SHA-256 校验值。
-- `assets/`、`docs/images/`：横幅与 1.7.0 纯面板实拍图。
-- **Releases**：仅提供自研独立模块 APK（`QingYan-1.7.0-module-38.apk`）。
-
-## 免责声明
-
-本项目为个人学习与自用工具，仅供技术交流。使用任何第三方模块、框架注入或重签名客户端均可能带来账号风控与使用风险，请自行评估后谨慎使用。请勿用于商业售卖或二次打包冒充分发。所有商标与宿主程序版权归其各自权利人所有。
+<p align="center"><sub>清晏 PureFeed · 让信息更干净，让画面更纯粹</sub></p>
