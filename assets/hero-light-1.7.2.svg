@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="清晏 PureFeed — 让信息更干净，让画面更纯粹">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0A1120"/>
-      <stop offset="100%" stop-color="#101D33"/>
+      <stop offset="0%" stop-color="#F7FAFF"/>
+      <stop offset="100%" stop-color="#E6F0FE"/>
     </linearGradient>
     <radialGradient id="glow" cx="88%" cy="20%" r="55%">
-      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.20"/>
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.16"/>
       <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="qbg" x1="0" y1="0" x2="1" y2="1">
@@ -18,7 +18,7 @@
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
     </linearGradient>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#60A5FA" stroke-opacity="0.05" stroke-width="1"/>
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#2563EB" stroke-opacity="0.045" stroke-width="1"/>
     </pattern>
     <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
       <feDropShadow dx="0" dy="10" stdDeviation="16" flood-color="#1D4ED8" flood-opacity="0.12"/>
@@ -41,7 +41,7 @@
   <rect width="1200" height="380" rx="24" fill="url(#bg)"/>
   <rect width="1200" height="380" rx="24" fill="url(#grid)"/>
   <rect width="1200" height="380" rx="24" fill="url(#glow)"/>
-  <rect x="0.75" y="0.75" width="1198.5" height="378.5" rx="23.5" fill="none" stroke="#24426E" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="378.5" rx="23.5" fill="none" stroke="#C7DBFA" stroke-width="1.5"/>
 
   <!-- Brand mark -->
   <g transform="translate(64,64)" filter="url(#shadow)">
@@ -58,42 +58,42 @@
   </g>
 
   <!-- Type hierarchy -->
-  <text x="64" y="212" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="13" font-weight="600" letter-spacing="1.8" fill="#60A5FA">PUREFEED · ANDROID MODULE</text>
-  <rect x="322" y="198" width="78" height="25" rx="12.5" fill="#172A4A" stroke="#2D4E86" stroke-width="1"/>
-  <text x="361" y="215" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="600" letter-spacing="0.3" fill="#60A5FA">v1.7.1</text>
-  <text x="62" y="270" font-family="Inter, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="50" font-weight="700" letter-spacing="-0.6" fill="#F8FAFC">清晏 <tspan font-weight="600" font-size="42" fill="#CBD5E1">PureFeed</tspan></text>
-  <text x="64" y="314" font-family="Inter, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="20" fill="#CBD5E1">让信息更干净，让画面更纯粹 —— 抖音内容过滤与交互增强</text>
+  <text x="64" y="212" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="13" font-weight="600" letter-spacing="1.8" fill="#2563EB">PUREFEED · ANDROID MODULE</text>
+  <rect x="322" y="198" width="78" height="25" rx="12.5" fill="#DBEAFE" stroke="#BFDBFE" stroke-width="1"/>
+  <text x="361" y="215" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="600" letter-spacing="0.3" fill="#2563EB">v1.7.2</text>
+  <text x="62" y="270" font-family="Inter, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="50" font-weight="700" letter-spacing="-0.6" fill="#0F172A">清晏 <tspan font-weight="600" font-size="42" fill="#334155">PureFeed</tspan></text>
+  <text x="64" y="314" font-family="Inter, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="20" fill="#334155">让信息更干净，让画面更纯粹 —— 抖音内容过滤与交互增强</text>
 
   <!-- Glass chips -->
   <g font-family="Inter, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="14" font-weight="600">
-    <rect x="64" y="334" width="142" height="30" rx="15" fill="#2563EB" fill-opacity="0.16" stroke="#60A5FA" stroke-opacity="0.32"/>
-    <text x="135" y="354" text-anchor="middle" fill="#BFDBFE">液态玻璃界面</text>
-    <rect x="218" y="334" width="146" height="30" rx="15" fill="#2563EB" fill-opacity="0.16" stroke="#60A5FA" stroke-opacity="0.32"/>
-    <text x="291" y="354" text-anchor="middle" fill="#BFDBFE">113 项精选设置</text>
-    <rect x="376" y="334" width="132" height="30" rx="15" fill="#2563EB" fill-opacity="0.16" stroke="#60A5FA" stroke-opacity="0.32"/>
-    <text x="442" y="354" text-anchor="middle" fill="#BFDBFE">LSPatch 免 Root</text>
+    <rect x="64" y="334" width="142" height="30" rx="15" fill="#2563EB" fill-opacity="0.08" stroke="#2563EB" stroke-opacity="0.22"/>
+    <text x="135" y="354" text-anchor="middle" fill="#1D4ED8">液态玻璃界面</text>
+    <rect x="218" y="334" width="146" height="30" rx="15" fill="#2563EB" fill-opacity="0.08" stroke="#2563EB" stroke-opacity="0.22"/>
+    <text x="291" y="354" text-anchor="middle" fill="#1D4ED8">113 项精选设置</text>
+    <rect x="376" y="334" width="132" height="30" rx="15" fill="#2563EB" fill-opacity="0.08" stroke="#2563EB" stroke-opacity="0.22"/>
+    <text x="442" y="354" text-anchor="middle" fill="#1D4ED8">LSPatch 免 Root</text>
   </g>
 
   <!-- Decorative product UI card (abstract, pure vector) -->
   <g clip-path="url(#cardClip)">
-    <rect x="864" y="54" width="276" height="272" rx="24" fill="#111D33" fill-opacity="0.72" stroke="#2A4A7A" stroke-width="1.5"/>
+    <rect x="864" y="54" width="276" height="272" rx="24" fill="#FFFFFF" fill-opacity="0.78" stroke="#D6E4F8" stroke-width="1.5"/>
     <rect x="884" y="76" width="86" height="24" rx="12" fill="#2563EB" fill-opacity="0.12"/>
-    <text x="927" y="93" text-anchor="middle" font-family="Inter, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="12" font-weight="600" fill="#60A5FA">视频过滤</text>
+    <text x="927" y="93" text-anchor="middle" font-family="Inter, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="12" font-weight="600" fill="#2563EB">视频过滤</text>
 
-    <rect x="884" y="114" width="236" height="50" rx="12" fill="#172642"/>
-    <text x="898" y="144" font-family="Inter, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="14" font-weight="500" fill="#E2E8F0">推广与广告卡片</text>
+    <rect x="884" y="114" width="236" height="50" rx="12" fill="#F1F5FB"/>
+    <text x="898" y="144" font-family="Inter, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="14" font-weight="500" fill="#334155">推广与广告卡片</text>
     <rect x="1078" y="126" width="30" height="20" rx="10" fill="#2563EB"/>
     <circle cx="1098" cy="136" r="7" fill="#FFFFFF"/>
 
-    <rect x="884" y="172" width="236" height="50" rx="12" fill="#172642"/>
-    <text x="898" y="202" font-family="Inter, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="14" font-weight="500" fill="#E2E8F0">隐藏标签锁定</text>
+    <rect x="884" y="172" width="236" height="50" rx="12" fill="#F1F5FB"/>
+    <text x="898" y="202" font-family="Inter, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="14" font-weight="500" fill="#334155">隐藏标签锁定</text>
     <rect x="1078" y="184" width="30" height="20" rx="10" fill="#2563EB"/>
     <circle cx="1098" cy="194" r="7" fill="#FFFFFF"/>
 
-    <rect x="884" y="230" width="236" height="50" rx="12" fill="#172642"/>
-    <text x="898" y="260" font-family="Inter, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="14" font-weight="500" fill="#E2E8F0">透明与沉浸</text>
+    <rect x="884" y="230" width="236" height="50" rx="12" fill="#F1F5FB"/>
+    <text x="898" y="260" font-family="Inter, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="14" font-weight="500" fill="#334155">透明与沉浸</text>
     <rect x="1078" y="242" width="30" height="20" rx="10" fill="#2563EB" fill-opacity="0.35"/>
     <circle cx="1089" cy="252" r="7" fill="#FFFFFF"/>
   </g>
-  <rect x="864" y="54" width="276" height="272" rx="24" fill="none" stroke="#2A4A7A" stroke-width="1.5"/>
+  <rect x="864" y="54" width="276" height="272" rx="24" fill="none" stroke="#D6E4F8" stroke-width="1.5"/>
 </svg>

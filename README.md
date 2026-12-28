@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark-1.7.1.svg">
-    <img src="assets/hero-light-1.7.1.svg" alt="清晏 PureFeed — 让信息更干净，让画面更纯粹" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark-1.7.2.svg">
+    <img src="assets/hero-light-1.7.2.svg" alt="清晏 PureFeed — 让信息更干净，让画面更纯粹" width="100%">
   </picture>
 </p>
 
@@ -51,7 +51,7 @@
   </tr>
 </table>
 
-**1.7.1 更新摘要**：新增冰蓝玻璃水滴应用图标（独立模块在系统应用列表中显示专属图标，支持 Android 13+ 主题图标）；设置面板标题栏与侧边栏入口徽标统一升级为同款水滴标识；保持 **113 项**精选设置与配置导入导出向下兼容。完整记录见 [CHANGELOG.md](CHANGELOG.md)。
+**1.7.2 更新摘要**：修复搜索视频页、他人主页作品播放页中右栏按钮隐藏不生效的问题——头像、关注、点赞、收藏、唱片、动态入口、昵称文案与右栏透明度等净化设置现在与首页同步生效；保持 **113 项**精选设置与配置导入导出向下兼容。完整记录见 [CHANGELOG.md](CHANGELOG.md)。
 
 <details>
 <summary><strong>查看 113 项功能分组总览（9 个分组）</strong></summary>
@@ -96,7 +96,7 @@
 
 | 项目 | 说明 |
 | :--- | :--- |
-| 当前版本 | `1.7.1`（`versionName`）/ `39`（`versionCode`），模块标签「清晏」 |
+| 当前版本 | `1.7.2`（`versionName`）/ `40`（`versionCode`），模块标签「清晏」 |
 | 模块包名 / 作用域 | `dev.local.fusion` / 抖音 `com.ss.android.ugc.aweme`（启用时只勾选抖音） |
 | 适配宿主 | 抖音 **41.7.0**（`versionCode = 1400300`）；其他版本按独立组件降级跳过未匹配项 |
 | 运行形态 | 实测为 **免 Root LSPatch 内嵌（`sigBypassLevel=2`）**；Root LSPosed 独立加载环境未专项实测 |
@@ -113,7 +113,7 @@
 
 ### 方式一：已有 LSPatch / 框架环境（推荐）
 
-1. 前往 [Releases](https://github.com/xuni288/QingYan/releases/latest) 下载 `QingYan-1.7.1-module-39.apk`。
+1. 前往 [Releases](https://github.com/xuni288/QingYan/releases/latest) 下载 `QingYan-1.7.2-module-40.apk`。
 2. 在 LSPatch 管理器中导入该模块并启用，作用域**只勾选抖音**（`com.ss.android.ugc.aweme`）。
 3. 在系统应用信息中**强行停止**抖音，再重新打开即可生效。
 
@@ -123,7 +123,7 @@
 <summary><strong>展开 LSPatch 自行合成步骤与覆盖升级注意事项</strong></summary>
 <br>
 
-1. 从官方渠道获取抖音原版安装包，并下载本仓库 Release 的 `QingYan-1.7.1-module-39.apk`。
+1. 从官方渠道获取抖音原版安装包，并下载本仓库 Release 的 `QingYan-1.7.2-module-40.apk`。
 2. 使用 LSPatch 标准流程（嵌入模块模式）将模块打进官方包。
 3. 安装合成后的包（若手机已装同签名同版本代码的抖音，可直接覆盖安装保留数据）。
 
