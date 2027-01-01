@@ -60,7 +60,7 @@
   <!-- Type hierarchy -->
   <text x="64" y="212" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="13" font-weight="600" letter-spacing="1.8" fill="#60A5FA">PUREFEED · ANDROID MODULE</text>
   <rect x="322" y="198" width="78" height="25" rx="12.5" fill="#172A4A" stroke="#2D4E86" stroke-width="1"/>
-  <text x="361" y="215" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="600" letter-spacing="0.3" fill="#60A5FA">v1.7.2</text>
+  <text x="361" y="215" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="600" letter-spacing="0.3" fill="#60A5FA">v1.7.3</text>
   <text x="62" y="270" font-family="Inter, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="50" font-weight="700" letter-spacing="-0.6" fill="#F8FAFC">清晏 <tspan font-weight="600" font-size="42" fill="#CBD5E1">PureFeed</tspan></text>
   <text x="64" y="314" font-family="Inter, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="20" fill="#CBD5E1">让信息更干净，让画面更纯粹 —— 抖音内容过滤与交互增强</text>
 
