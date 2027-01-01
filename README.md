@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark-1.7.3.svg">
-    <img src="assets/hero-light-1.7.3.svg" alt="清晏 PureFeed — 让信息更干净，让画面更纯粹" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark-1.7.4.svg">
+    <img src="assets/hero-light-1.7.4.svg" alt="清晏 PureFeed — 让信息更干净，让画面更纯粹" width="100%">
   </picture>
 </p>
 
@@ -51,10 +51,10 @@
   </tr>
 </table>
 
-**1.7.3 更新摘要**：分享面板新增原生风格快捷下载入口（视频/音频/图片下载，可选复制作品链接），采用与原生功能项同尺寸的白圆托品牌色图标，并在「选择分享 / 分别发送」时自动隐藏、退出后自动恢复；优化双击与单击手势的播放状态识别，将主页双击动作及右栏净化设置更稳定地同步到搜索与他人主页视频详情页（支持详情页双击评论自动暂停）。保持 **113 项**精选设置与配置导入导出向下兼容。完整记录见 [CHANGELOG.md](CHANGELOG.md)。
+**1.7.4 更新摘要**：双击手势覆盖屏幕全范围（含两侧边缘，横竖屏一致），左右两侧双击不再误触点赞，同时保护搜索、评论、分享等按钮的原生单击；分享面板下载入口注入更稳定、即开即现，支持相同内容自动去重并计入导出记录，新增慢线路自动切换与更多下载端口兼容；修复部分合集样式详情页双击无法打开评论的问题；配置导出导入补齐双击模式与时长角标项；移除无效的「退出时保留后台」项，精选设置调整为 **112 项**（其余编号保持不变）。完整记录见 [CHANGELOG.md](CHANGELOG.md)。
 
 <details>
-<summary><strong>查看 113 项功能分组总览（9 个分组）</strong></summary>
+<summary><strong>查看 112 项功能分组总览（9 个分组）</strong></summary>
 
 | 分组 | 数量 | 主要内容 |
 | :--- | :---: | :--- |
@@ -66,7 +66,7 @@
 | 播放控制 | 12 | 自动连播与延迟、5 档倍速、返回保持进度、防误触刷新、时长角标 |
 | 手势操作 | 9 | 双击屏幕动作（四选一）、长按上下半屏、快捷菜单自定义、误触确认 |
 | 下载保存 | 12 | 评论媒体保存、GIF/MP4 格式、实况照片、编码与目录设置、进度通知 |
-| 评论与其他 | 7 | 评论区主题外观实时预览、评论快捷操作、弹窗关键词屏蔽、后台保留 |
+| 评论与其他 | 6 | 评论区主题外观实时预览、评论快捷操作、弹窗关键词屏蔽 |
 | 模块管理 | 12 | 抖音设置页入口、功能自检、诊断报告、配置导入导出、`#139–#144` 入口与更新 |
 
 </details>
@@ -96,7 +96,7 @@
 
 | 项目 | 说明 |
 | :--- | :--- |
-| 当前版本 | `1.7.3`（`versionName`）/ `41`（`versionCode`），模块标签「清晏」 |
+| 当前版本 | `1.7.4`（`versionName`）/ `42`（`versionCode`），模块标签「清晏」 |
 | 模块包名 / 作用域 | `dev.local.fusion` / 抖音 `com.ss.android.ugc.aweme`（启用时只勾选抖音） |
 | 适配宿主 | 抖音 **41.7.0**（`versionCode = 1400300`）；其他版本按独立组件降级跳过未匹配项 |
 | 运行形态 | 实测为 **免 Root LSPatch 内嵌（`sigBypassLevel=2`）**；Root LSPosed 独立加载环境未专项实测 |
@@ -113,7 +113,7 @@
 
 ### 方式一：已有 LSPatch / 框架环境（推荐）
 
-1. 前往 [Releases](https://github.com/xuni288/QingYan/releases/latest) 下载 `QingYan-1.7.3-module-41.apk`。
+1. 前往 [Releases](https://github.com/xuni288/QingYan/releases/latest) 下载 `QingYan-1.7.4-module-42.apk`。
 2. 在 LSPatch 管理器中导入该模块并启用，作用域**只勾选抖音**（`com.ss.android.ugc.aweme`）。
 3. 在系统应用信息中**强行停止**抖音，再重新打开即可生效。
 
@@ -123,7 +123,7 @@
 <summary><strong>展开 LSPatch 自行合成步骤与覆盖升级注意事项</strong></summary>
 <br>
 
-1. 从官方渠道获取抖音原版安装包，并下载本仓库 Release 的 `QingYan-1.7.3-module-41.apk`。
+1. 从官方渠道获取抖音原版安装包，并下载本仓库 Release 的 `QingYan-1.7.4-module-42.apk`。
 2. 使用 LSPatch 标准流程（嵌入模块模式）将模块打进官方包。
 3. 安装合成后的包（若手机已装同签名同版本代码的抖音，可直接覆盖安装保留数据）。
 
