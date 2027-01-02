@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark-1.7.4.svg">
-    <img src="assets/hero-light-1.7.4.svg" alt="清晏 PureFeed — 让信息更干净，让画面更纯粹" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark-1.7.5.svg">
+    <img src="assets/hero-light-1.7.5.svg" alt="清晏 PureFeed — 让信息更干净，让画面更纯粹" width="100%">
   </picture>
 </p>
 
@@ -51,7 +51,7 @@
   </tr>
 </table>
 
-**1.7.4 更新摘要**：双击手势覆盖屏幕全范围（含两侧边缘，横竖屏一致），左右两侧双击不再误触点赞，同时保护搜索、评论、分享等按钮的原生单击；分享面板下载入口注入更稳定、即开即现，支持相同内容自动去重并计入导出记录，新增慢线路自动切换与更多下载端口兼容；修复部分合集样式详情页双击无法打开评论的问题；配置导出导入补齐双击模式与时长角标项；移除无效的「退出时保留后台」项，精选设置调整为 **112 项**（其余编号保持不变）。完整记录见 [CHANGELOG.md](CHANGELOG.md)。
+**1.7.5 更新摘要**：修复手机端文案「展开/收起」与「消息」会话列表点击无响应、反而触发视频暂停或弹出「未识别当前视频」提示的问题（根因为宽文案行超过旧按钮宽度阈值、以及会话列表自绘容器未被识别为可点行，导致原生点击被模块手势吞掉）；同时为非视频场景的单击与双击增加静默保护。双击打开评论（含屏幕两侧）、单击暂停恢复、上滑切条保持正常，精选设置维持 **112 项**不变。完整记录见 [CHANGELOG.md](CHANGELOG.md)。
 
 <details>
 <summary><strong>查看 112 项功能分组总览（9 个分组）</strong></summary>
@@ -96,7 +96,7 @@
 
 | 项目 | 说明 |
 | :--- | :--- |
-| 当前版本 | `1.7.4`（`versionName`）/ `42`（`versionCode`），模块标签「清晏」 |
+| 当前版本 | `1.7.5`（`versionName`）/ `43`（`versionCode`），模块标签「清晏」 |
 | 模块包名 / 作用域 | `dev.local.fusion` / 抖音 `com.ss.android.ugc.aweme`（启用时只勾选抖音） |
 | 适配宿主 | 抖音 **41.7.0**（`versionCode = 1400300`）；其他版本按独立组件降级跳过未匹配项 |
 | 运行形态 | 实测为 **免 Root LSPatch 内嵌（`sigBypassLevel=2`）**；Root LSPosed 独立加载环境未专项实测 |
@@ -113,7 +113,7 @@
 
 ### 方式一：已有 LSPatch / 框架环境（推荐）
 
-1. 前往 [Releases](https://github.com/xuni288/QingYan/releases/latest) 下载 `QingYan-1.7.4-module-42.apk`。
+1. 前往 [Releases](https://github.com/xuni288/QingYan/releases/latest) 下载 `QingYan-1.7.5-module-43.apk`。
 2. 在 LSPatch 管理器中导入该模块并启用，作用域**只勾选抖音**（`com.ss.android.ugc.aweme`）。
 3. 在系统应用信息中**强行停止**抖音，再重新打开即可生效。
 
@@ -123,7 +123,7 @@
 <summary><strong>展开 LSPatch 自行合成步骤与覆盖升级注意事项</strong></summary>
 <br>
 
-1. 从官方渠道获取抖音原版安装包，并下载本仓库 Release 的 `QingYan-1.7.4-module-42.apk`。
+1. 从官方渠道获取抖音原版安装包，并下载本仓库 Release 的 `QingYan-1.7.5-module-43.apk`。
 2. 使用 LSPatch 标准流程（嵌入模块模式）将模块打进官方包。
 3. 安装合成后的包（若手机已装同签名同版本代码的抖音，可直接覆盖安装保留数据）。
 
